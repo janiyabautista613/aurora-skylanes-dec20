@@ -1,0 +1,28 @@
+/* Aurora Skylanes — page shell. The game itself is one canvas, fully offline. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #060d1f; }
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background:
+    radial-gradient(1100px 520px at 18% -8%, rgba(82, 255, 184, 0.22), transparent 60%),
+    radial-gradient(900px 480px at 88% 0%, rgba(255, 77, 210, 0.16), transparent 60%),
+    linear-gradient(180deg, #0a1730, #060d1f 70%);
+}
+#wrap { width: min(1280px, 100vw); padding: 10px; }
+canvas#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1280 / 800;
+  border-radius: 16px;
+  border: 2px solid rgba(122, 224, 255, 0.45);
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.6), 0 0 0 6px rgba(10, 25, 55, 0.7);
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+}
+#hint { color: #bfe3ff; text-align: center; font-size: 14px; margin: 10px 0 2px; }
+#hint b { color: #ffe14d; }
